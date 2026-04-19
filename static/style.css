@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;          /* шире, чтобы вместить более крупные элементы */
+    margin: 50px auto;
+    padding: 30px;
+    background: #f0f2f5;
+}
+
+h1 {
+    color: #1a73e8;
+    font-size: 42px;           /* было 28px */
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+p {
+    color: #5f6368;
+    text-align: center;
+    font-size: 20px;           /* добавлен размер */
+}
+
+textarea {
+    width: 100%;
+    padding: 15px;             /* больше внутренних отступов */
+    border: 2px solid #dadce0; /* чуть толще граница */
+    border-radius: 12px;       /* больше скругление */
+    font-size: 20px;           /* крупный шрифт */
+    box-sizing: border-box;
+    height: 250px;             /* высокое поле ввода */
+    resize: vertical;
+}
+
+button {
+    background: #1a73e8;
+    color: white;
+    border: none;
+    padding: 14px 32px;        /* увеличенная кнопка */
+    border-radius: 8px;
+    font-size: 18px;           /* крупный текст на кнопке */
+    cursor: pointer;
+    margin-top: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+button:hover {
+    background: #1557b0;
+}
+
+.result {
+    margin-top: 40px;
+    padding: 25px;             /* больше внутренних отступов */
+    background: #e8f0fe;
+    border-left: 6px solid #1a73e8;  /* толще полоса слева */
+    border-radius: 12px;
+}
+
+.result h3 {
+    margin: 0 0 15px 0;
+    color: #1a73e8;
+    font-size: 28px;           /* крупный заголовок результата */
+}
+
+.result p {
+    margin: 0;
+    text-align: left;
+    color: #202124;
+    font-size: 20px;           /* крупный текст результата */
+}
